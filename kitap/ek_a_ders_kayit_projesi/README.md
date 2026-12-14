@@ -9,9 +9,22 @@ bir üst dizininden çalıştırılır:
 bash ders-kayit/derle_calistir.sh
 ```
 
-Birim testleri için `junit-platform-console-standalone-1.13.4.jar` dosyasını
-`ders-kayit/` içine indirip orada `bash testleri_calistir.sh` çalıştırın.
-`MenuIskeleti.java`, menü döngüsünün tek dosyalık iskeletidir.
+Birim testleri için önce projeyi derleyin, sonra
+[`junit-platform-console-standalone-1.13.4.jar`](https://repo1.maven.org/maven2/org/junit/platform/junit-platform-console-standalone/1.13.4/junit-platform-console-standalone-1.13.4.jar) dosyasını `ders-kayit/` içine indirip
+orada `bash testleri_calistir.sh` çalıştırın. Betik, test derlemesi başarısız olursa
+veya hiç test bulunamazsa hata koduyla durur. Sınıf yolu ayırıcısı Linux ve macOS'ta
+`:`, Windows'ta `;` karakteridir. Windows PowerShell'de `ders-kayit/` içinde:
+
+```powershell
+$JAR = "junit-platform-console-standalone-1.13.4.jar"
+javac -encoding UTF-8 -d out (Get-ChildItem -Recurse -Filter *.java src).FullName
+Remove-Item -Recurse -Force out-test -ErrorAction SilentlyContinue
+if ($LASTEXITCODE -eq 0) { javac -encoding UTF-8 -cp "out;$JAR" -d out-test (Get-ChildItem -Recurse -Filter *.java test).FullName }
+if ($LASTEXITCODE -eq 0) { java -jar $JAR execute -cp "out;out-test" --scan-class-path --fail-if-no-tests }
+```
+
+`MenuIskeleti.java`, menü döngüsünün tek dosyalık iskeletidir:
+`java MenuIskeleti.java` ile çalışır.
 
 | Sıra | Dosya |
 |---:|---|

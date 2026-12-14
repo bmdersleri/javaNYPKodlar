@@ -2,11 +2,10 @@
 
 *Laboratuvar Kitabı* kitabındaki kod örnekleri, kitaptaki sırayla.
 
-Her dosya tek başına çalışır (JDK 25):
+Kodlar JDK 25 ile denenmiştir. Tablodaki **Tür** sütununa göre:
 
-```bash
-java DosyaAdi.java
-```
+- *çalıştırılabilir*: tek dosyadır, derleme adımı olmadan `java DosyaAdi.java` ile çalışır.
+- [`cozumler/junit/`](cozumler/junit): JUnit 5 testleri, test ettikleri sınıflarla birlikte; komutlar klasörün kendi README dosyasındadır.
 
 | Sıra | Dosya | Tür |
 |---:|---|---|

@@ -8,13 +8,18 @@ Kitaplardaki QR kodları bu depodaki bölüm ve föy klasörlerine bağlanır.
 
 ## Çalıştırma
 
-Kodlar JDK 25 ile denenmiştir. Her örnek tek dosyadır ve derleme adımı olmadan çalışır:
+Kodlar JDK 25 ile denenmiştir. Her klasörün README dosyasındaki **Tür** sütunu,
+örneğin nasıl çalıştırılacağını gösterir:
 
-```bash
-java DosyaAdi.java
-```
+| Tür | Komut |
+|---|---|
+| çalıştırılabilir | `java DosyaAdi.java` (tek dosya, derleme adımı gerekmez) |
+| derlenir (main yok) | `javac -d out DosyaAdi.java` (giriş metodu yoktur, çalıştırılmaz) |
+| bilerek derleme hatası | `javac DosyaAdi.java` (`derleme_hatasi_ornekleri/` klasörlerinde; derleyici hata verir) |
+| proje ve çok dosyalı örnekler | Ek A `ders-kayit/`, Bölüm 5 `paket_ornegi/`, Bölüm 14 `junit/`, Föy 14 `cozumler/junit/`: klasörün kendi README dosyasındaki komutlar |
 
-`derleme_hatasi_ornekleri/` klasörlerindeki dosyalar kitaptaki bilerek hatalı örneklerdir; derlenmezler.
+JUnit testleri için `junit-platform-console-standalone-1.13.4.jar` dosyası gerekir; ilgili README
+indirme bağlantısını ve Linux/macOS ile Windows komutlarını verir.
 
 ## Kitap
 

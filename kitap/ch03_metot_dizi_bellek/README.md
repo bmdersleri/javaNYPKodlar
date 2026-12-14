@@ -2,14 +2,10 @@
 
 *Java ile Nesneye Yönelik Programlama* kitabındaki kod örnekleri, kitaptaki sırayla.
 
-Her dosya tek başına çalışır (JDK 25):
+Kodlar JDK 25 ile denenmiştir. Tablodaki **Tür** sütununa göre:
 
-```bash
-java DosyaAdi.java
-```
-
-`derleme_hatasi_ornekleri/` klasöründeki dosyalar kitaptaki **bilerek hatalı** örneklerdir;
-derleyicinin verdiği hatayı görmek için `javac DosyaAdi.java` ile derleyin.
+- *çalıştırılabilir*: tek dosyadır, derleme adımı olmadan `java DosyaAdi.java` ile çalışır.
+- *bilerek derleme hatası*: `derleme_hatasi_ornekleri/` klasöründedir; derleyicinin verdiği hatayı görmek için `javac DosyaAdi.java` ile derleyin.
 
 | Sıra | Dosya | Tür |
 |---:|---|---|
