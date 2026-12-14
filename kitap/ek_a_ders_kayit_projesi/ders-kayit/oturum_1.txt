@@ -1,0 +1,78 @@
+=== Üniversite Ders Kayıt Sistemi ===
+1 Katalog ve kişiler | 2 Derse kayıt | 3 Not girişi
+4 Dönem özeti | 5 Transkript | 6 Kaydet | 0 Çıkış
+Seçim> 1
+K201 | Elif Cömert | Doç. Dr.
+K101 | Hatice Kırbaş | öğrenci no: 20240001, sınıf: 2
+K102 | Ahmet Çifci | öğrenci no: 20240002, sınıf: 1
+BLM101 | Programlama | Zorunlu | 4 kredi | Doç. Dr. Elif Cömert
+BLM110 | Sayısal İlkeler | Zorunlu | 1 kredi | atanmamış
+BLM204 | Nesneye Yönelik Programlama | Laboratuvarlı | 3 kredi | Doç. Dr. Elif Cömert
+BLM205 | Bilgi Görselleştirme | Seçmeli | 3 kredi | atanmamış
+MAT201 | Ayrık Matematik | Seçmeli | 4 kredi | atanmamış
+Seçim> 2
+Öğrenci no> 20240001
+Ders kodu> BLM205
+Kabul: BLM205 | toplam kredi: 3
+Seçim> 2
+Öğrenci no> 20240001
+Ders kodu> BLM101
+Kabul: BLM101 | toplam kredi: 7
+Seçim> 2
+Öğrenci no> 20240001
+Ders kodu> BLM101
+Ret: BLM101 | ders zaten kayıtlı
+Seçim> 2
+Öğrenci no> 20240001
+Ders kodu> MAT201
+Ret: MAT201 | 4 kredi isteniyor, 3 kredi kaldı
+Seçim> 2
+Öğrenci no> 20240001
+Ders kodu> BLM204
+Kabul: BLM204 | toplam kredi: 10
+Seçim> 2
+Öğrenci no> 20240001
+Ders kodu> BLM110
+Ret: BLM110 | 3 derslik kontenjan dolu
+Seçim> 3
+Öğrenci no> 20240001
+Ders kodu> BLM101
+Vize> 80
+Final> 90
+BLM101: 86 puan, harf notu AA
+Seçim> 3
+Öğrenci no> 20240001
+Ders kodu> BLM205
+Vize> 70
+Final> 78
+BLM205: 75 puan, harf notu BA
+Seçim> 3
+Öğrenci no> 20240001
+Ders kodu> BLM204
+Vize> 60
+Final> 68
+BLM204: 65 puan, harf notu BB
+Seçim> 3
+Öğrenci no> 20240001
+Ders kodu> MAT201
+Vize> 75
+Final> 75
+Hata: MAT201 dersine kayıt yok
+Seçim> 4
+Öğrenci no> 20240001
+K101 | Hatice Kırbaş | öğrenci no: 20240001, sınıf: 2
+BLM101 | Programlama | 4 kredi | 0 TL
+BLM205 | Bilgi Görselleştirme | 3 kredi | 300 TL
+BLM204 | Nesneye Yönelik Programlama | 3 kredi | 200 TL
+Toplam: 10 kredi, 500 TL
+Seçim> 5
+Öğrenci no> 20240001
+Yöntem (K: kredi ağırlıklı, B: basit)> K
+Güz | BLM101 | Programlama | AA
+Güz | BLM205 | Bilgi Görselleştirme | BA
+Güz | BLM204 | Nesneye Yönelik Programlama | BB
+Ortalama: 3,55 | geçilen kredi: 10
+Seçim> 6
+2 transkript dosyası kaydedildi.
+Seçim> 0
+Güle güle.

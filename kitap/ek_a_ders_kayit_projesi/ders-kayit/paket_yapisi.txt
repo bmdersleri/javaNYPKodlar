@@ -1,0 +1,12 @@
+ders-kayit/
+├── src/tr/edu/universite/kayit/
+│   ├── model/       Kisi, Ogrenci, OgretimUyesi, Ders, ZorunluDers, SecmeliDers,
+│   │                LaboratuvarliDers, DersFabrikasi, Donem, HarfNotu, TranskriptSatiri
+│   ├── kurallar/    DonemKaydi, KayitReddiException ve üç alt sınıfı
+│   ├── notlar/      Notlandirilabilir, DersNotu, NotHesaplama, KrediAgirlikli
+│   ├── depo/        TranskriptDeposu, GecersizNotSatiriException
+│   └── uygulama/    KayitSistemi, KayitMenusu, Uygulama
+└── test/tr/edu/universite/kayit/
+    ├── kurallar/    DonemKaydiTest
+    ├── depo/        TranskriptDeposuTest
+    └── uygulama/    KayitMenusuTest

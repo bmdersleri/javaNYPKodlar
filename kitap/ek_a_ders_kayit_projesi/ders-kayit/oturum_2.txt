@@ -1,0 +1,14 @@
+20240001.csv | Satır 5: katalogda olmayan ders BLM999
+20240001: 3 transkript satırı yüklendi
+=== Üniversite Ders Kayıt Sistemi ===
+1 Katalog ve kişiler | 2 Derse kayıt | 3 Not girişi
+4 Dönem özeti | 5 Transkript | 6 Kaydet | 0 Çıkış
+Seçim> 5
+Öğrenci no> 20240001
+Yöntem (K: kredi ağırlıklı, B: basit)> B
+Güz | BLM101 | Programlama | AA
+Güz | BLM205 | Bilgi Görselleştirme | BA
+Güz | BLM204 | Nesneye Yönelik Programlama | BB
+Ortalama: 3,50 | geçilen kredi: 10
+Seçim> 0
+Güle güle.
