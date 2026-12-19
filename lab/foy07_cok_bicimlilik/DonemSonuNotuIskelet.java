@@ -11,7 +11,8 @@ class Degerlendirme {
     private final int agirlik;
 
     Degerlendirme(String kod, int puan, int agirlik) {
-        if (kod == null || kod.isBlank() || puan < 0 || puan > 100 || agirlik < 1 || agirlik > 100) {
+        if (kod == null || kod.isBlank() || puan < 0 || puan > 100
+                || agirlik < 1 || agirlik > 100) {
             throw new IllegalArgumentException("Geçersiz değerlendirme");
         }
         this.kod = kod;

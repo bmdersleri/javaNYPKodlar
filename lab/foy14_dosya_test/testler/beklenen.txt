@@ -1,0 +1,5 @@
+Eşit: true
+GEÇTİ: eksik alan
+GEÇTİ: sayı olmayan kredi
+Yüklenen: 3
+Boş yeri olan: NYP103, NYP104

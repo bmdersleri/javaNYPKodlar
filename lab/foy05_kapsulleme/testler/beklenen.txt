@@ -1,0 +1,3 @@
+Hatice, tekrar: false
+Bahar, dolu şube: false
+Önceki liste: [20240001, 20240002]

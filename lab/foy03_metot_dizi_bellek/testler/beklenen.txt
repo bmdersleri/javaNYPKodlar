@@ -1,0 +1,3 @@
+BLM202: 6 kredi (katalog indisi 2, sıralı indis 0)
+BLM203 katalogda yok (sonuç: -2).
+Öğrenci 4: henüz yüklenmedi

@@ -66,3 +66,9 @@ indirme bağlantısını ve Linux/macOS ile Windows komutlarını verir.
 ## Lisans
 
 Kodlar eğitim amaçlı serbestçe kullanılabilir; kaynak gösterilmesi rica olunur.
+
+## Baskı kodları ve çıktı denetimi
+
+[JNYP 0.2.7 ve JNYPLAB 0.1.3 için sabit kaynak](https://github.com/bmdersleri/javaNYPKodlar/tree/a14efb424bb5c89bd987988704ee1b59ffbc4092). Yerel etiketler `jnyp-v0.2.7` ve `jnyplab-v0.1.3` aynı ağacı gösterir. Bu eski ağacın içinde yeni denetimler yoktur.
+
+Güncel çalışma için depoyu bütün olarak indirin. Her föyün `testler/README.md` dosyası, kendi uygulamanızı çözüm koduna gerek duymadan sınama komutunu verir. JDK 25 yeterlidir. Föy 14’ün ayrıca JUnit kurulumu vardır.

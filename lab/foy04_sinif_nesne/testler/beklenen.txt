@@ -1,0 +1,3 @@
+Ders oluşmadı: kredi 1 ile 8 arasında olmalı: 12
+KABUL: Ahmet Çifci -> BLM204 (boş yer: 0)
+RED: Yasemin Cömert -> BLM204 (boş yer: 0)

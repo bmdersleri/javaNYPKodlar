@@ -1,0 +1,3 @@
+Ogrenci: Misafir
+Toplam kredi: 11
+Ortalama kredi: 3,67

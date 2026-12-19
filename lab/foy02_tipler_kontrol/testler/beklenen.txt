@@ -1,0 +1,3 @@
+Kalan     : MAT101 (%25)
+En yüksek : 91
+GANO      : 2.71 (Başarılı)

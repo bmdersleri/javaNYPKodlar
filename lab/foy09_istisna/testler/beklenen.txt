@@ -1,0 +1,3 @@
+Neden: NumberFormatException
+Satır 4 reddedildi: Puan 0 ile 100 arasında olmalı
+Not oturumu kapandı.
